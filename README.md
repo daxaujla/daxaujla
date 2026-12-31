@@ -31,6 +31,7 @@ Recent badges: Salesforce Headless Toolkit · Secure and Trusted Headless Founda
 - Oracle Playbook for Supply Chain Excellence: Training and Assessment
 
 **Other**
+- Pharmacy Technician: National Pharmacy University
 - Software Development: Webtech Learning (Chandigarh)
 - Cybersecurity training: Palo Alto Networks / Merit America (in progress)
 - Diploma in Dietetics, Health & Nutrition: VLCC (2023)
